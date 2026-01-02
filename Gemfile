@@ -16,7 +16,7 @@ gem "puma", ">= 5.0"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 gem 'bcrypt', '~> 3.1.7' # For hashing passwords securely
-gem 'jwt', '~> 2.2'      # For generating JSON Web Tokens
+gem 'jwt', '~> 3.1'      # For generating JSON Web Tokens
 
 # Use the database-backed adapters for Rails.cache, Active Job, and Action Cable
 gem "solid_cache"
